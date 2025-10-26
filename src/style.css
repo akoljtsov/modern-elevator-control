@@ -1,0 +1,207 @@
+/* --- ЗАГАЛЬНИЙ ФОН --- */
+.root-pane {
+    -fx-background-color: linear-gradient(to bottom, #232526, #414345);
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+}
+
+/* --- КОНТЕЙНЕР ШАХТ --- */
+.shafts-container {
+    -fx-background-color: #1a1a1a;
+    -fx-border-color: #555;
+    -fx-border-width: 0 1px 0 0;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.5), 10, 0.0, 0, 2);
+}
+
+.shaft-title {
+    -fx-text-fill: #aaa;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+/* --- ШАХТА: ЗМІНА КОЛЬОРУ НА БРУДНО-БІЛИЙ ОДНОТОННИЙ --- */
+.floor-section {
+    -fx-fill: #e0e0d1; /* Брудно-білий, однотонний */
+    -fx-stroke: transparent;
+}
+/* Ці стилі більше не потрібні, якщо шахти однотонні */
+.floor-section-even {
+    -fx-fill: #e0e0d1; /* Перевизначаємо на однотонний */
+}
+.floor-section-odd {
+    -fx-fill: #e0e0d1; /* Перевизначаємо на однотонний */
+}
+
+/* --- ЛІНІЇ ПОВЕРХІВ --- */
+.floor-line {
+    -fx-stroke: #b0b0a0; /* Темніший відтінок для ліній, щоб були видимі */
+    -fx-stroke-width: 0.5px;
+    -fx-stroke-dash-array: null;
+}
+
+/* --- НУМЕРАЦІЯ ПОВЕРХІВ НА ШАХТІ --- */
+.floor-labels-container {
+    -fx-padding: 0 10px;
+    -fx-background-color: #1a1a1a;
+}
+.floor-label-shaft {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #888;
+}
+
+/* --- НОВА ГРАФІКА КАБІНИ: ЗМІНА КОЛЬОРУ НА ЗЕЛЕНИЙ --- */
+.cabin-visual-pane {
+}
+
+.cabin-base {
+    -fx-fill: linear-gradient(to bottom, #4CAF50, #2E7D32); /* Зелений градієнт */
+    -fx-stroke: #388E3C;
+    -fx-stroke-width: 1px;
+    -fx-arc-width: 10;
+    -fx-arc-height: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 10, 0.0, 0, 0);
+}
+
+.cabin-door-left, .cabin-door-right {
+    -fx-fill: linear-gradient(to bottom, #66BB6A, #4CAF50); /* Світліший зелений для дверей */
+    -fx-stroke: #388E3C;
+    -fx-stroke-width: 1px;
+    -fx-arc-width: 10;
+    -fx-arc-height: 10;
+}
+
+.cabin-status-text {
+    -fx-fill: white; /* Білий текст для кращої читабельності на зеленому фоні */
+    -fx-font-weight: bold;
+    -fx-font-size: 11px;
+}
+
+/* --- СТИЛЬ ДЛЯ СИГНАЛУ ТРИВОГИ --- */
+.cabin-visual-pane.cabin-alarm .cabin-base {
+    -fx-fill: linear-gradient(to bottom, #FF416C, #FF4B2B);
+    -fx-stroke: #FF0000;
+    -fx-effect: dropshadow(gaussian, #FF0000, 20, 0.0, 0, 0);
+}
+
+
+/* --- ПРАВА ПАНЕЛЬ КЕРУВАННЯ --- */
+.control-panel {
+    -fx-background-color: #2b2b2b;
+}
+
+.panel-title {
+    -fx-font-size: 18px;
+    -fx-text-fill: #00aaff;
+    -fx-font-weight: bold;
+    -fx-padding: 0 0 10 0;
+    -fx-border-color: #00aaff;
+    -fx-border-width: 0 0 2px 0;
+}
+
+/* --- Стиль для однієї кнопки виклику --- */
+.call-button-single {
+    -fx-background-color: linear-gradient(to bottom, #555, #333);
+    -fx-text-fill: #ccc;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-border-color: #777;
+    -fx-border-radius: 8;
+    -fx-border-width: 1px;
+    -fx-pref-height: 45px;
+}
+
+.call-button-single:hover {
+    -fx-background-color: linear-gradient(to bottom, #666, #444);
+    -fx-border-color: #999;
+}
+
+/* Активна (натиснута) кнопка */
+.call-button-active {
+    -fx-background-color: linear-gradient(to bottom, #00c6ff, #0072ff);
+    -fx-text-fill: white;
+    -fx-border-color: #00aaff;
+    -fx-effect: dropshadow(gaussian, #00aaff, 15, 0.0, 0, 0);
+}
+
+/* --- СТИЛІ ДЛЯ РУЧНОГО КЕРУВАННЯ --- */
+.combo-box {
+    -fx-background-color: #3c3c3c;
+    -fx-border-color: #555;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+.combo-box .list-cell {
+    -fx-background-color: #3c3c3c;
+    -fx-text-fill: white;
+}
+.combo-box .list-cell:hover {
+    -fx-background-color: #00aaff;
+}
+
+.button {
+    -fx-background-color: #444;
+    -fx-text-fill: #eee;
+    -fx-font-weight: bold;
+    -fx-border-color: #666;
+}
+.button:hover {
+    -fx-background-color: #555;
+}
+.manual-button-send {
+    -fx-background-color: #0072ff; /* Синя кнопка */
+    -fx-text-fill: white;
+}
+.manual-button-send:hover {
+    -fx-background-color: #00aaff;
+}
+
+
+/* --- НИЖНЯ ПАНЕЛЬ ЛОГІВ --- */
+.log-panel {
+    -fx-background-color: #1a1a1a;
+    -fx-border-color: #555;
+    -fx-border-width: 1px 0 0 0;
+}
+
+.log-title {
+    -fx-text-fill: #aaa;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.log-scroll-pane {
+    -fx-background: #252525;
+    -fx-background-color: #252525;
+    -fx-border-color: #333;
+}
+
+.log-scroll-pane .viewport {
+    -fx-background-color: #252525;
+}
+
+.log-text {
+    -fx-fill: #00dd00; /* Зелений текст логів */
+    -fx-font-family: "Consolas", "Monospaced";
+    -fx-font-size: 13px;
+}
+
+/* --- СТИЛІ ДЛЯ SCROLLPANE --- */
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane .scroll-bar:vertical,
+.scroll-pane .scroll-bar:horizontal {
+    -fx-background-color: #2b2b2b;
+}
+
+.scroll-pane .scroll-bar .thumb {
+    -fx-background-color: #555;
+    -fx-background-radius: 5;
+}
